@@ -1,7 +1,7 @@
 {
   "name": "scraper-challenge",
   "version": "1.0.0",
-  "description": "Tu tarea es crear un scraper en TypeScript desde cero que extraiga información del siguiente sitio web. El scraper debe navegar por todas las páginas, extraer los datos de cada documento y descargar los PDFs asociados, manejando correctamente los errores de rate limiting.",
+  "description": "Scraper OEFA.",
   "main": "index.js",
   "scripts": {
     "test": "jest",
