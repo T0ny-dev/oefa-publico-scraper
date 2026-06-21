@@ -1,0 +1,26 @@
+{
+  "name": "scraper-challenge",
+  "version": "1.0.0",
+  "description": "Tu tarea es crear un scraper en TypeScript desde cero que extraiga información del siguiente sitio web. El scraper debe navegar por todas las páginas, extraer los datos de cada documento y descargar los PDFs asociados, manejando correctamente los errores de rate limiting.",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "start": "ts-node src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/jest": "^30.0.0",
+    "@types/node": "^26.0.0",
+    "jest": "^30.4.2",
+    "ts-jest": "^29.4.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "axios": "^1.18.0",
+    "cheerio": "^1.2.0"
+  }
+}

@@ -1,0 +1,18 @@
+# Dependencias de paquetes
+node_modules/
+package-lock.json
+
+# Salidas de compilación
+dist/
+
+# Carpeta de salida del Scraper (metadatos y PDFs)
+output/
+
+# Notas de investigación internas
+investigation_notes.md
+
+# Archivos de depuración y temporales
+*.xml
+*.log
+.DS_Store
+Thumbs.db
